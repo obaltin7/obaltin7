@@ -1,10 +1,3 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="100%" height="200" style="object-fit: cover;" />
-<br />
-
-<div align="center">
-  <br>
-  <img src="https://github.com/user-attachments/assets/6359d679-6fc7-4c5a-af4b-75eebe6c4ef1" width="220" height="220" style="border-radius: 50%; object-fit: cover; box-shadow: 0 0 15px rgba(0,255,255,0.5);" />
 
   <h1>Hi there, I'm Onur Berke Altın 👋</h1>
   
